@@ -1,0 +1,88 @@
+import type { Industry } from '@/types/salary'
+
+export const INDUSTRIES: Industry[] = [
+  {
+    id: 1,
+    name: 'Technology',
+    code: 'tech',
+    description: 'Software, hardware, SaaS, cloud, semiconductors',
+    multiplier: 1.30,
+  },
+  {
+    id: 2,
+    name: 'Financial Services',
+    code: 'finance',
+    description: 'Banking, investment management, insurance, fintech',
+    multiplier: 1.28,
+  },
+  {
+    id: 3,
+    name: 'Consulting',
+    code: 'consulting',
+    description: 'Management consulting, IT consulting, professional services',
+    multiplier: 1.22,
+  },
+  {
+    id: 4,
+    name: 'Healthcare & Pharma',
+    code: 'healthcare',
+    description: 'Hospitals, biotech, pharmaceuticals, medical devices',
+    multiplier: 1.12,
+  },
+  {
+    id: 5,
+    name: 'Energy & Utilities',
+    code: 'energy',
+    description: 'Oil & gas, renewables, utilities, mining',
+    multiplier: 1.15,
+  },
+  {
+    id: 6,
+    name: 'Manufacturing',
+    code: 'manufacturing',
+    description: 'Automotive, aerospace, industrial, FMCG production',
+    multiplier: 0.96,
+  },
+  {
+    id: 7,
+    name: 'Retail & E-Commerce',
+    code: 'retail',
+    description: 'Brick-and-mortar retail, online marketplaces, logistics',
+    multiplier: 0.86,
+  },
+  {
+    id: 8,
+    name: 'Media & Entertainment',
+    code: 'media',
+    description: 'Streaming, advertising, gaming, publishing',
+    multiplier: 1.02,
+  },
+  {
+    id: 9,
+    name: 'Education',
+    code: 'education',
+    description: 'K-12, higher education, EdTech, corporate training',
+    multiplier: 0.78,
+  },
+  {
+    id: 10,
+    name: 'Government & Public Sector',
+    code: 'government',
+    description: 'Federal, state, local government, defense, NGOs',
+    multiplier: 0.82,
+  },
+  {
+    id: 11,
+    name: 'Real Estate',
+    code: 'real_estate',
+    description: 'Property development, REITs, construction, facilities',
+    multiplier: 0.92,
+  },
+  {
+    id: 12,
+    name: 'Telecommunications',
+    code: 'telecom',
+    description: 'Mobile operators, ISPs, satellite, infrastructure',
+    multiplier: 1.05,
+  },
+]

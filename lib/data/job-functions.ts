@@ -1,0 +1,88 @@
+import type { JobFunction } from '@/types/salary'
+
+export const JOB_FUNCTIONS: JobFunction[] = [
+  {
+    id: 1,
+    name: 'Software Engineering',
+    code: 'engineering',
+    description: 'Software development, platform, infrastructure, QA',
+    multiplier: 1.22,
+  },
+  {
+    id: 2,
+    name: 'Data Science & Analytics',
+    code: 'data_science',
+    description: 'ML/AI, business intelligence, data engineering',
+    multiplier: 1.28,
+  },
+  {
+    id: 3,
+    name: 'Product Management',
+    code: 'product',
+    description: 'Product strategy, roadmap, go-to-market',
+    multiplier: 1.18,
+  },
+  {
+    id: 4,
+    name: 'Finance & Accounting',
+    code: 'finance_acct',
+    description: 'FP&A, controllership, treasury, audit',
+    multiplier: 1.10,
+  },
+  {
+    id: 5,
+    name: 'Sales & Business Development',
+    code: 'sales',
+    description: 'Account executives, BDR, partnerships',
+    multiplier: 1.08,
+  },
+  {
+    id: 6,
+    name: 'Marketing',
+    code: 'marketing',
+    description: 'Brand, growth, demand generation, content',
+    multiplier: 0.98,
+  },
+  {
+    id: 7,
+    name: 'Human Resources',
+    code: 'hr',
+    description: 'Talent acquisition, HRBP, L&D, compensation',
+    multiplier: 0.88,
+  },
+  {
+    id: 8,
+    name: 'Operations',
+    code: 'operations',
+    description: 'Supply chain, logistics, project management',
+    multiplier: 0.94,
+  },
+  {
+    id: 9,
+    name: 'Legal & Compliance',
+    code: 'legal',
+    description: 'Corporate law, regulatory, risk management',
+    multiplier: 1.14,
+  },
+  {
+    id: 10,
+    name: 'Customer Success',
+    code: 'customer_success',
+    description: 'Customer support, account management, onboarding',
+    multiplier: 0.78,
+  },
+  {
+    id: 11,
+    name: 'Design & UX',
+    code: 'design',
+    description: 'Product design, UX research, brand design',
+    multiplier: 1.05,
+  },
+  {
+    id: 12,
+    name: 'Cybersecurity',
+    code: 'cybersecurity',
+    description: 'Security engineering, SOC, penetration testing, GRC',
+    multiplier: 1.32,
+  },
+]
